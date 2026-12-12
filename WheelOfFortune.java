@@ -7,12 +7,12 @@ public class WheelOfFortune {
         Random random = new Random();
 
         String[] words = {
-                "JAVA",
-                "COMPUTER",
-                "PROGRAM",
-                "SCHOOL",
-                "GAMING",
-                "INTERNET"
+                "ALIBEK",
+                "JUMANAZAR",
+                "RUSLAN",
+                "ERNEST",
+                "AIDIN",
+                "KAIRAT"
         };
 
         String word = words[random.nextInt(words.length)];
